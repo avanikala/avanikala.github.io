@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avani Kala — Data Engineer</title>
+    <meta name="description" content="Data Engineer with 5+ years of experience designing ETL pipelines, cloud data infrastructure, and BI solutions across GCP and Azure.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AK</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="assets/resume/CV_AvaniKala_DataEngineer.pdf" target="_blank" rel="noopener" class="btn-resume">Resume</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-greeting">Hi, my name is</p>
+            <h1 class="hero-name">Avani Kala.</h1>
+            <h2 class="hero-title">I build data pipelines that scale.</h2>
+            <p class="hero-bio">
+                I'm a Data Engineer with 5+ years of experience designing and building ETL pipelines,
+                cloud data infrastructure, and BI solutions across GCP and Azure. Currently based in New York,
+                automating data workflows for enterprise clients at WPP Media.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/avanikala" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/avanikala/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:avanikala21@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" aria-label="Scroll to About"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a Data Engineer who loves turning messy, fragmented data into reliable pipelines and
+                        clear insights. Over the past five years I've designed end-to-end ETL workflows, built
+                        cloud-native data infrastructure on <strong>GCP</strong> and <strong>Azure</strong>, and
+                        partnered with BI teams to ship dashboards that actually drive decisions.
+                    </p>
+                    <p>
+                        My day-to-day is mostly Python, SQL, BigQuery, Cloud Run, Pub/Sub, and Databricks. I hold
+                        an M.S. in Data Analytics Engineering from <strong>Northeastern University</strong> and a
+                        B.Tech in Computer Science.
+                    </p>
+                    <p>
+                        Outside of pipelines, I'm interested in observability, data quality, and finding ways to
+                        eliminate manual work.
+                    </p>
+                    <a href="assets/resume/CV_AvaniKala_DataEngineer.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+                        View Resume <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="about-details">
+                    <div class="detail-item">
+                        <span class="detail-label"><i class="fas fa-briefcase"></i> Current Role</span>
+                        <span class="detail-value">Senior Data Analyst @ WPP Media</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label"><i class="fas fa-graduation-cap"></i> Education</span>
+                        <span class="detail-value">M.S. Data Analytics Engineering, Northeastern University (2024)</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+                        <span class="detail-value">New York, NY</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label"><i class="fas fa-certificate"></i> Certifications</span>
+                        <span class="detail-value">GCP Professional Cloud Engineer</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label"><i class="fas fa-envelope"></i> Email</span>
+                        <span class="detail-value"><a href="mailto:avanikala21@gmail.com">avanikala21@gmail.com</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">PySpark</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="tag">GCP BigQuery</span>
+                        <span class="tag">Cloud Run Functions</span>
+                        <span class="tag">Cloud Run Services</span>
+                        <span class="tag">Pub/Sub</span>
+                        <span class="tag">Azure Databricks</span>
+                        <span class="tag">Azure Data Factory</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-bar"></i> Tools &amp; BI</h3>
+                    <div class="skill-tags">
+                        <span class="tag">PowerBI</span>
+                        <span class="tag">Looker (LookML)</span>
+                        <span class="tag">Adverity</span>
+                        <span class="tag">SAP</span>
+                        <span class="tag">Power Automate</span>
+                        <span class="tag">Advanced Excel</span>
+                        <span class="tag">draw.io</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-layer-group"></i> Libraries</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Pandas</span>
+                        <span class="tag">NumPy</span>
+                        <span class="tag">Scikit-Learn</span>
+                        <span class="tag">Matplotlib</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-tags">
+                        <span class="tag">MySQL</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">CosmosDB</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-users"></i> Professional</h3>
+                    <div class="skill-tags">
+                        <span class="tag">ETL Design</span>
+                        <span class="tag">Statistical Analysis</span>
+                        <span class="tag">A/B Testing</span>
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Cross-functional Collaboration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Senior Data Analyst</h3>
+                            <span class="timeline-company">GroupM Worldwide / WPP Media</span>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> New York, NY</span>
+                                <span class="timeline-date"><i class="fas fa-calendar"></i> Feb 2025 – Present</span>
+                            </div>
+                        </div>
+                        <ul>
+                            <li>Manage end-to-end ETL and data migration for multiple clients using <strong>Adverity</strong> and <strong>Azure</strong>, ensuring high data availability and integrity for metrics like video start and completion rates.</li>
+                            <li>Collaborate with the BI team to align ETL pipeline development with client expectations, directly supporting data-driven strategy and migration success.</li>
+                            <li>Engineer <strong>BigQuery</strong> tables, views, and scheduled queries that accelerate dashboard creation and reporting cycles.</li>
+                            <li>Develop and deploy <strong>Google Cloud Run Functions</strong> in Python to securely connect with client servers and automate transfer of media reports (impressions, media cost).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Business Analyst Intern</h3>
+                            <span class="timeline-company">Xcel Energy</span>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Saint Paul, MN</span>
+                                <span class="timeline-date"><i class="fas fa-calendar"></i> Jan 2024 – Aug 2024</span>
+                            </div>
+                        </div>
+                        <ul>
+                            <li>Engineered a Python-based ETL pipeline to extract daily work orders from <strong>SAP</strong>, automating data ingestion and reducing manual comparison effort by <strong>2 hours/day</strong>.</li>
+                            <li>Designed a daily data ingestion pipeline from the <strong>GeoTab API</strong>, significantly reducing manual log comparison time.</li>
+                            <li>Automated paper-based field processes with <strong>Microsoft Power Automate</strong>, saving field workers and managers 2 hours/day.</li>
+                            <li>Co-developed a solution with the SAP team to enhance daily fleet-hour ingestion for the Gas Operations team.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Business Analyst</h3>
+                            <span class="timeline-company">Bajaj Finance Ltd.</span>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                                <span class="timeline-date"><i class="fas fa-calendar"></i> Feb 2022 – Aug 2022</span>
+                            </div>
+                        </div>
+                        <ul>
+                            <li>Led ETL pipeline development with SQL and Python, cutting manual data processing time by <strong>50%</strong>.</li>
+                            <li>Built a <strong>PowerBI</strong> dashboard for core business KPIs, eliminating <strong>6 hours</strong> of manual reporting per week.</li>
+                            <li>Refined Business Requirements Documents alongside cross-functional teams and senior stakeholders.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Junior Data Engineer</h3>
+                            <span class="timeline-company">Qwinix Technologies</span>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                                <span class="timeline-date"><i class="fas fa-calendar"></i> Sep 2021 – Jan 2022</span>
+                            </div>
+                        </div>
+                        <ul>
+                            <li>Contributed to development and maintenance of cloud-based data pipelines on <strong>GCP</strong>.</li>
+                            <li>Completed a 3-month GCP infrastructure training and earned the <strong>GCP Cloud Engineer</strong> certification.</li>
+                            <li>Designed and implemented <strong>Looker</strong> dashboards using LookML to visualize KPIs.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Software Engineer</h3>
+                            <span class="timeline-company">Zensar Technologies</span>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                                <span class="timeline-date"><i class="fas fa-calendar"></i> Aug 2019 – Aug 2021</span>
+                            </div>
+                        </div>
+                        <ul>
+                            <li>Co-developed a knowledge base using statistical analysis to identify common customer queries and enable efficient self-service.</li>
+                            <li>Designed ERD and Sequence diagrams to document data relationships as database complexity scaled.</li>
+                            <li>Implemented data-driven strategies in SQL that reduced support ticket volume by <strong>20%</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-database project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/avanikala" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>Bookstore Sales Data Warehouse</h3>
+                    <p>
+                        Designed and implemented an operational PostgreSQL database for bookstore sales,
+                        including ERD and relational diagrams. Built a ROLAP schema for the data warehouse
+                        with logical fact/dimension modeling, and incorporated OLAP operations (slicing, dicing,
+                        drill-downs) for analytical reporting.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag tag-sm">SQL</span>
+                        <span class="tag tag-sm">OLAP</span>
+                        <span class="tag tag-sm">Talend</span>
+                        <span class="tag tag-sm">PostgreSQL</span>
+                        <span class="tag tag-sm">draw.io</span>
+                    </div>
+                </div>
+
+                <div class="project-card project-card-placeholder">
+                    <div class="project-header">
+                        <i class="fas fa-plus project-icon"></i>
+                    </div>
+                    <h3>More projects coming soon</h3>
+                    <p>
+                        I'm continually working on new data engineering side projects.
+                        Check out my GitHub for the latest.
+                    </p>
+                    <a href="https://github.com/avanikala" target="_blank" rel="noopener" class="btn btn-outline-blue">
+                        Visit GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">
+                I'm always open to discussing data engineering, new opportunities, or interesting projects.
+                Drop a line — I'll get back to you.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:avanikala21@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>avanikala21@gmail.com</span>
+                </a>
+                <a href="https://github.com/avanikala" target="_blank" rel="noopener" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/avanikala</span>
+                </a>
+                <a href="https://www.linkedin.com/in/avanikala/" target="_blank" rel="noopener" class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <span>linkedin.com/in/avanikala</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Designed &amp; built by Avani Kala &middot; <span id="year"></span></p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

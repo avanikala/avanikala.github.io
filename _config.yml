@@ -1,0 +1,15 @@
+title: Avani Kala | Data Engineer
+description: Data Engineer with 5+ years of experience designing ETL pipelines, cloud data infrastructure, and BI solutions across GCP and Azure.
+url: "https://avanikala.github.io"
+baseurl: ""
+
+author:
+  name: Avani Kala
+  email: avanikala21@gmail.com
+
+github_username: avanikala
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - .gitignore
